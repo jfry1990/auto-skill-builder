@@ -1,0 +1,27 @@
+{
+  "description": "Auto-skill-builder hooks: Stop hook for graceful exits, SessionEnd for hard exits",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ${CLAUDE_PLUGIN_ROOT}/hooks/stop-hook.py",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ${CLAUDE_PLUGIN_ROOT}/hooks/session-end-hook.py",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

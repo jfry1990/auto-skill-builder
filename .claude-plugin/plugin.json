@@ -1,0 +1,7 @@
+{
+  "name": "auto-skill-builder",
+  "description": "Automatically detects repetitive workflow patterns at session end and builds new skills from them. Analyzes session transcripts for repeated actions, checks existing skill coverage, and proposes building new skills when patterns are not already covered.",
+  "author": {
+    "name": "Joshua Fryszer"
+  }
+}
